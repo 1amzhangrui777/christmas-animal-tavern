@@ -9,3 +9,6 @@ node_modules/
 *.mp3
 *.m4a
 *.wav
+
+# Only deliberately provided deployment audio may be added here.
+!assets/bgm.mp3
